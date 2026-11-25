@@ -300,20 +300,3 @@ main>div:last-child {
     color: #aaa2bc;
     font-size: 12px;
 }
-
-/* Responsive */
-@media (max-width: 768px) {
-    .footer-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .site-footer {
-        padding: 40px 7% 20px;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        text-align: center;
-    }
-}
